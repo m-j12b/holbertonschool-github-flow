@@ -1,6 +1,8 @@
 # Collaboration Guidelines
 
-Effective teamwork depends on continuous feedback and shared understanding.
+HEAD
+Collaboration requires adaptability, trust, and continuous alignment among team members.
+bc48f31d3453d7881fde2d4477244b94745f48bc
 
 When multiple people work on these documents, it is common for changes to overlap. Overlapping changes can lead to merge conflicts, which are a normal part of a collaborative workflow.
 
